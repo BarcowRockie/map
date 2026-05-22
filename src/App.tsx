@@ -1139,18 +1139,18 @@ const RevenueCalculator = () => {
 export default function SkillTree() {
   const [nodes, setNodes] = useState(initialNodes);
   const [edges, setEdges] = useState(initialEdges);
-  const [selectedNode, setSelectedNode] = useState(null);
-  const [selectedEdge, setSelectedEdge] = useState(null);
-  const [editingNode, setEditingNode] = useState(null);
-  const [draggingNode, setDraggingNode] = useState(null);
-  const [resizingNode, setResizingNode] = useState(null);
-  const [hoveredNode, setHoveredNode] = useState(null);
-  const [hoveredEdge, setHoveredEdge] = useState(null);
+  const [selectedNode, setSelectedNode] = useState<any>(null);
+  const [selectedEdge, setSelectedEdge] = useState<any>(null);
+  const [editingNode, setEditingNode] = useState<any>(null);
+  const [draggingNode, setDraggingNode] = useState<any>(null);
+  const [resizingNode, setResizingNode] = useState<any>(null);
+  const [hoveredNode, setHoveredNode] = useState<any>(null);
+  const [hoveredEdge, setHoveredEdge] = useState<any>(null);
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const [zoom, setZoom] = useState(0.55);
   const [isPanning, setIsPanning] = useState(false);
   const [panStart, setPanStart] = useState({ x: 0, y: 0 });
-  const [creatingConnection, setCreatingConnection] = useState(null);
+  const [creatingConnection, setCreatingConnection] = useState<any>(null);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
   const [filter, setFilter] = useState('all');
   const [sidebarOpen, setSidebarOpen] = useState(true);
